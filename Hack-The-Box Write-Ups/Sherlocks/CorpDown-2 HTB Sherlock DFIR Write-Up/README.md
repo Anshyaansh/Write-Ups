@@ -91,21 +91,7 @@ Three phrases shape the investigation:
 - **Task 19:** `C:\Users\Public\Downloads\Backup.7z`
 - **Task 20:** `s1rx:S1rx_vzNDP79yv`
 
-All 20 were accepted by the platform:
-
-![Tasks 1 to 9 accepted](screenshots/00a-answers-accepted-tasks-1-9.png)
-
-*Figure 0a — `00a-answers-accepted-tasks-1-9.png`: Tasks 1 to 9, each marked correct.*
-
-![Tasks 9 to 17 accepted](screenshots/00b-answers-accepted-tasks-9-17.png)
-
-*Figure 0b — `00b-answers-accepted-tasks-9-17.png`: Tasks 9 to 17, each marked correct.*
-
-![Tasks 17 to 20 accepted](screenshots/00c-answers-accepted-tasks-17-20.png)
-
-*Figure 0c — `00c-answers-accepted-tasks-17-20.png`: Tasks 17 to 20, each marked correct.*
-
-The rest of this write-up explains **why** each answer is correct, **where** the artifact lives and **how** to reproduce it.
+This write-up explains **why** each answer is correct, **where** the artifact lives and **how** to reproduce it.
 
 ---
 
