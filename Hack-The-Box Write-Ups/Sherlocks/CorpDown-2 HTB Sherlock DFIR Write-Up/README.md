@@ -2,8 +2,6 @@
 
 *A task-by-task DFIR walkthrough: from a poisoned shortcut in an internal chat to a domain-admin backdoor, an RDP foothold and a WinSCP exfiltration — using Event Logs, wtmp, the USN journal, registry hives and one reverse-engineered keylogger.*
 
-📖 Also on Medium: [CorpDown-2 HTB Sherlock Write-Up: From a Chat Shortcut to Domain Admin](https://medium.com/@Plo2wist/corpdown-2-htb-sherlock-write-up-from-a-chat-shortcut-to-domain-admin-1249126fad1b)
-
 Every task below has the same structure, so you can reuse it as a mini-playbook:
 
 | Block | What it gives you |
