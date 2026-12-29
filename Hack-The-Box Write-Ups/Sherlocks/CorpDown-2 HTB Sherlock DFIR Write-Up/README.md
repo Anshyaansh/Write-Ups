@@ -1,5 +1,7 @@
 # 🏢 CorpDown-2 — HTB Sherlock DFIR Write-Up
 
+![Evidence folders](screenshots/image.png)
+
 *A task-by-task DFIR walkthrough: from a poisoned shortcut in an internal chat to a domain-admin backdoor, an RDP foothold and a WinSCP exfiltration — using Event Logs, wtmp, the USN journal, registry hives and one reverse-engineered keylogger.*
 
 Every task below has the same structure, so you can reuse it as a mini-playbook:
